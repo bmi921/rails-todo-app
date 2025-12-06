@@ -1,0 +1,16 @@
+<div id="<%= dom_id todo %>" class="flex items-center space-x-4">
+  <div class="flex-shrink-0">
+    <% if todo.completed %>
+      <span class="inline-flex items-center justify-center h-6 w-6 rounded-full bg-green-100 text-green-600">
+        <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+      </span>
+    <% else %>
+      <span class="inline-block h-6 w-6 rounded-full border-2 border-gray-300"></span>
+    <% end %>
+  </div>
+  <div class="min-w-0 flex-1">
+    <p class="text-sm font-medium text-gray-900 truncate <%= 'line-through text-gray-400' if todo.completed %>">
+      <%= todo.title %>
+    </p>
+  </div>
+</div>
